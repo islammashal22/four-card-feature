@@ -1,0 +1,156 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: "Poppins", sans-serif;
+  color: hsl(229, 23%, 23%);
+  text-align: center;
+  width: 90%;
+  margin: 0 auto;
+}
+
+.light-text {
+  margin-top: 20px;
+  font-weight: 200;
+  color: hsl(212, 6%, 44%);
+}
+
+.container {
+  display: grid;
+  /* margin-block: 2.25rem; */
+  grid-template-columns: 1fr;
+  gap: 1.5rem;
+  padding: 1.5rem;
+  justify-content: center;
+  /* margin: 50px; */
+}
+
+.card1 {
+  border-top: 4px solid hsl(180, 62%, 55%);
+  background-color: white;
+  border-radius: 10px;
+  padding: 2rem;
+  /* height: 100%; */
+  text-align: left;
+  box-shadow: 0 10px 15px rgba(0, 0, 0, 0.1);
+}
+
+.card2 {
+  position: relative;
+  border-top: 4px solid hsl(0, 78%, 62%);
+  background-color: white;
+  border-radius: 10px;
+  padding: 2rem;
+  text-align: left;
+  box-shadow: 0 10px 15px rgba(0, 0, 0, 0.1);
+}
+.card3 {
+  border-top: 4px solid hsl(34, 97%, 64%);
+  background-color: white;
+  border-radius: 10px;
+  padding: 2rem;
+  text-align: left;
+  box-shadow: 0 10px 15px rgba(0, 0, 0, 0.1);
+}
+.card4 {
+  border-top: 4px solid hsl(212, 86%, 64%);
+  background-color: white;
+  border-radius: 10px;
+  padding: 2rem;
+  text-align: left;
+  box-shadow: 0 10px 15px rgba(0, 0, 0, 0.1);
+}
+h1 {
+  font-size: 2rem;
+  margin-bottom: 1rem;
+  color: hsl(234, 12%, 34%);
+  font-weight: 600;
+}
+h2 {
+  font-size: 1.5rem;
+  margin-bottom: 1rem;
+  color: hsl(234, 12%, 34%);
+  font-weight: 600;
+}
+
+p {
+  font-size: 15px;
+  line-height: 1.5;
+  margin-bottom: 2rem;
+  color: hsl(234, 12%, 34%);
+}
+
+/* .card-container {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+  gap: 25px;
+  max-width: 1200px;
+  max-height: 200px;
+  margin: 0 auto;
+} */
+
+@media (min-width: 1200px) {
+  .container {
+    /* margin-block: 2.25rem; */
+    max-width: 1440px;
+    margin: 0 100px 0 100px;
+    padding: 1rem;
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 30px;
+    font-family: "Barlow Semi Condensed", sans-serif;
+    justify-content: center;
+    align-items: center;
+  }
+  .card1 {
+    border-top: 4px solid hsl(180, 62%, 55%);
+    background-color: white;
+    border-radius: 10px;
+    padding: 1rem;
+    text-align: left;
+    box-shadow: 0 10px 15px rgba(0, 0, 0, 0.1);
+    grid-column: 1;
+    align-self: center;
+    grid-row: span 2;
+  }
+
+  .card2 {
+    border-top: 4px solid hsl(0, 78%, 62%);
+    background-color: white;
+    border-radius: 10px;
+    padding: 1rem;
+    text-align: left;
+    box-shadow: 0 10px 15px rgba(0, 0, 0, 0.1);
+    grid-column: 2;
+    grid-row: 1;
+  }
+  .card3 {
+    border-top: 4px solid hsl(34, 97%, 64%);
+    background-color: white;
+    border-radius: 10px;
+    padding: 1rem;
+    text-align: left;
+    box-shadow: 0 10px 15px rgba(0, 0, 0, 0.1);
+    grid-column: 2;
+    grid-row: 2;
+  }
+  .card4 {
+    border-top: 4px solid hsl(212, 86%, 64%);
+    background-color: white;
+    border-radius: 10px;
+    padding: 1rem;
+    text-align: left;
+    box-shadow: 0 10px 15px rgba(0, 0, 0, 0.1);
+    grid-column: 3;
+    align-self: center;
+    grid-row: span 2;
+  }
+}
+img {
+  margin-top: 1rem;
+  margin-bottom: 1rem;
+  float: right;
+}
